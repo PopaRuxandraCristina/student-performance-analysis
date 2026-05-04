@@ -33,7 +33,7 @@ def show_clustering(df_scaled, df_clean):
     
     st.info("""
     **Interpretare:** Căutăm punctul unde panta graficului devine brusc mai lină (arată ca un „cot”). 
-    Acesta este numărul optim de grupuri unde adăugarea unui nou cluster nu mai aduce o îmbunătățire semnificativă.
+    Acesta este numărul optim de grupuri unde adăugarea unui nou cluster nu mai aduce o îmbunătățire semnificativă. În cazul de față, numarul optim de clustere este 2.
     """)
 
     # --- 2. RULARE K-MEANS ---
